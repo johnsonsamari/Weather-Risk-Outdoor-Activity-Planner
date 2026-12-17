@@ -1,4 +1,3 @@
-"""Rule-based activity risk analysis; safety decisions are not delegated to AI."""
 class ActivityRiskAnalyzer:
     def analyze(self, activity: str, forecast) -> dict:
         reasons = []
@@ -34,3 +33,4 @@ class ActivityRiskAnalyzer:
             "Outdoor event":"Have shelter and a weather contingency plan."
         }.get(activity, "Use activity-specific precautions.")
         return {"level":level,"reasons":reasons,"activity_note":activity_note}
+
